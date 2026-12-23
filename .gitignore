@@ -1,0 +1,8 @@
+node_modules
+dist
+.vercel
+index.html
+gallery.html
+404.html
+about.html
+work
